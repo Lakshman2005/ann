@@ -1,0 +1,825 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (MiKTeX 24.1) (preloaded format=pdflatex 2025.10.28)  30 APR 2026 12:38
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**./crop_yield_paper.tex
+(crop_yield_paper.tex
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-01-04>
+
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/ieeetran\IEEEtran.cl
+s
+Document Class: IEEEtran 2015/08/26 V1.8b by Michael Shell
+-- See the "IEEEtran_HOWTO" manual for usage information.
+-- http://www.michaelshell.org/tex/ieeetran/
+\@IEEEtrantmpdimenA=\dimen140
+\@IEEEtrantmpdimenB=\dimen141
+\@IEEEtrantmpdimenC=\dimen142
+\@IEEEtrantmpcountA=\count187
+\@IEEEtrantmpcountB=\count188
+\@IEEEtrantmpcountC=\count189
+\@IEEEtrantmptoksA=\toks17
+LaTeX Font Info:    Trying to load font information for OT1+ptm on input line 5
+03.
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ot1ptm.fd
+File: ot1ptm.fd 2001/06/04 font definitions for OT1/ptm.
+)
+-- Using 8.5in x 11in (letter) paper.
+-- Using PDF output.
+\@IEEEnormalsizeunitybaselineskip=\dimen143
+-- This is a 10 point document.
+\CLASSINFOnormalsizebaselineskip=\dimen144
+\CLASSINFOnormalsizeunitybaselineskip=\dimen145
+\IEEEnormaljot=\dimen146
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <5> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <5> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <7> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <7> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <8> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <8> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <9> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <9> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <10> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <10> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <11> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <11> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <12> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <12> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <17> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <17> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <20> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <20> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <24> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <24> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+\IEEEquantizedlength=\dimen147
+\IEEEquantizedlengthdiff=\dimen148
+\IEEEquantizedtextheightdiff=\dimen149
+\IEEEilabelindentA=\dimen150
+\IEEEilabelindentB=\dimen151
+\IEEEilabelindent=\dimen152
+\IEEEelabelindent=\dimen153
+\IEEEdlabelindent=\dimen154
+\IEEElabelindent=\dimen155
+\IEEEiednormlabelsep=\dimen156
+\IEEEiedmathlabelsep=\dimen157
+\IEEEiedtopsep=\skip48
+\c@section=\count190
+\c@subsection=\count191
+\c@subsubsection=\count192
+\c@paragraph=\count193
+\c@IEEEsubequation=\count194
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\c@figure=\count195
+\c@table=\count196
+\@IEEEeqnnumcols=\count197
+\@IEEEeqncolcnt=\count198
+\@IEEEsubeqnnumrollback=\count199
+\@IEEEquantizeheightA=\dimen158
+\@IEEEquantizeheightB=\dimen159
+\@IEEEquantizeheightC=\dimen160
+\@IEEEquantizeprevdepth=\dimen161
+\@IEEEquantizemultiple=\count266
+\@IEEEquantizeboxA=\box51
+\@IEEEtmpitemindent=\dimen162
+\IEEEPARstartletwidth=\dimen163
+\c@IEEEbiography=\count267
+\@IEEEtranrubishbin=\box52
+) (C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/cite\cite.sty
+LaTeX Info: Redefining \cite on input line 302.
+LaTeX Info: Redefining \nocite on input line 332.
+Package: cite 2015/02/27  v 5.5
+)
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+Package: amsmath 2023/05/13 v2.17o AMS math features
+\@mathmargin=\skip51
+
+For additional information on amsmath, use the `?' option.
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+Package: amstext 2021/08/26 v2.01 AMS text
+
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks18
+\ex@=\dimen164
+)) (C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.st
+y
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen165
+) (C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count268
+LaTeX Info: Redefining \frac on input line 234.
+\uproot@=\count269
+\leftroot@=\count270
+LaTeX Info: Redefining \overline on input line 399.
+LaTeX Info: Redefining \colon on input line 410.
+\classnum@=\count271
+\DOTSCASE@=\count272
+LaTeX Info: Redefining \ldots on input line 496.
+LaTeX Info: Redefining \dots on input line 499.
+LaTeX Info: Redefining \cdots on input line 620.
+\Mathstrutbox@=\box53
+\strutbox@=\box54
+LaTeX Info: Redefining \big on input line 722.
+LaTeX Info: Redefining \Big on input line 723.
+LaTeX Info: Redefining \bigg on input line 724.
+LaTeX Info: Redefining \Bigg on input line 725.
+\big@size=\dimen166
+LaTeX Font Info:    Redeclaring font encoding OML on input line 743.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 744.
+\macc@depth=\count273
+LaTeX Info: Redefining \bmod on input line 905.
+LaTeX Info: Redefining \pmod on input line 910.
+LaTeX Info: Redefining \smash on input line 940.
+LaTeX Info: Redefining \relbar on input line 970.
+LaTeX Info: Redefining \Relbar on input line 971.
+\c@MaxMatrixCols=\count274
+\dotsspace@=\muskip16
+\c@parentequation=\count275
+\dspbrk@lvl=\count276
+\tag@help=\toks19
+\row@=\count277
+\column@=\count278
+\maxfields@=\count279
+\andhelp@=\toks20
+\eqnshift@=\dimen167
+\alignsep@=\dimen168
+\tagshift@=\dimen169
+\tagwidth@=\dimen170
+\totwidth@=\dimen171
+\lineht@=\dimen172
+\@envbody=\toks21
+\multlinegap=\skip52
+\multlinetaggap=\skip53
+\mathdisplay@stack=\toks22
+LaTeX Info: Redefining \[ on input line 2953.
+LaTeX Info: Redefining \] on input line 2954.
+)
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.st
+y
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+))
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/algorithms\algorithm
+ic.sty
+Package: algorithmic 2009/08/24 v0.1 Document Style `algorithmic'
+
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty
+Package: ifthen 2022/04/13 v1.1d Standard LaTeX ifthen package (DPC)
+)
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks23
+)
+\c@ALC@unique=\count280
+\c@ALC@line=\count281
+\c@ALC@rem=\count282
+\c@ALC@depth=\count283
+\ALC@tlm=\skip54
+\algorithmicindent=\skip55
+)
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.st
+y
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.st
+y
+Package: graphics 2022/03/10 v1.4e Standard LaTeX Graphics (DPC,SPQR)
+ (C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
+Package: trig 2021/08/11 v1.11 sin cos tan (DPC)
+)
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphic
+s.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 107.
+
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.
+def
+File: pdftex.def 2022/09/22 v1.2b Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen173
+\Gin@req@width=\dimen174
+)
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/base\textcomp.sty
+Package: textcomp 2020/02/02 v2.0n Standard LaTeX package
+)
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+Package: xcolor 2023/11/15 v3.01 LaTeX color extensions (UK)
+
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.c
+fg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.l
+tx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1350.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1354.
+Package xcolor Info: Model `RGB' extended on input line 1366.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1368.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1371.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1372.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1373.
+)
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/tools\tabularx.sty
+Package: tabularx 2023/07/08 v2.11c `tabularx' package (DPC)
+
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
+Package: array 2023/10/16 v2.5g Tabular extension package (FMi)
+\col@sep=\dimen175
+\ar@mcellbox=\box55
+\extrarowheight=\dimen176
+\NC@list=\toks24
+\extratabsurround=\skip56
+\backup@length=\skip57
+\ar@cellbox=\box56
+)
+\TX@col@width=\dimen177
+\TX@old@table=\dimen178
+\TX@old@col=\dimen179
+\TX@target=\dimen180
+\TX@delta=\dimen181
+\TX@cols=\count284
+\TX@ftn=\toks25
+)
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.st
+y
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen182
+\lightrulewidth=\dimen183
+\cmidrulewidth=\dimen184
+\belowrulesep=\dimen185
+\belowbottomsep=\dimen186
+\aboverulesep=\dimen187
+\abovetopsep=\dimen188
+\cmidrulesep=\dimen189
+\cmidrulekern=\dimen190
+\defaultaddspace=\dimen191
+\@cmidla=\count285
+\@cmidlb=\count286
+\@aboverulesep=\dimen192
+\@belowrulesep=\dimen193
+\@thisruleclass=\count287
+\@lastruleclass=\count288
+\@thisrulewidth=\dimen194
+)
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-
+pdftex.def
+File: l3backend-pdftex.def 2024-01-04 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count289
+\l__pdf_internal_box=\box57
+) (crop_yield_paper.aux)
+\openout1 = `crop_yield_paper.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 14.
+LaTeX Font Info:    ... okay on input line 14.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 14.
+LaTeX Font Info:    ... okay on input line 14.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 14.
+LaTeX Font Info:    ... okay on input line 14.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 14.
+LaTeX Font Info:    ... okay on input line 14.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 14.
+LaTeX Font Info:    ... okay on input line 14.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 14.
+LaTeX Font Info:    ... okay on input line 14.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 14.
+LaTeX Font Info:    ... okay on input line 14.
+
+-- Lines per column: 56 (exact).
+
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf
+.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count290
+\scratchdimen=\dimen195
+\scratchbox=\box58
+\nofMPsegments=\count291
+\nofMParguments=\count292
+\everyMPshowfont=\toks26
+\MPscratchCnt=\count293
+\MPscratchDim=\dimen196
+\MPnumerator=\count294
+\makeMPintoPDFobject=\count295
+\everyMPtoPDFconversion=\toks27
+)
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopd
+f-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sy
+s.cfg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
+LaTeX Font Info:    Calculating math sizes for size <11> on input line 33.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 33.
+
+
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 33.
+
+
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+Overfull \hbox (5.30612pt too wide) in paragraph at lines 33--33
+ [] 
+ []
+
+
+Overfull \hbox (5.30612pt too wide) in paragraph at lines 33--33
+ [] 
+ []
+
+
+Overfull \hbox (5.30612pt too wide) in paragraph at lines 33--33
+ [] 
+ []
+
+<media/image1.png, id=1, 453.33pt x 303.8625pt>
+File: media/image1.png Graphic file (type png)
+<use media/image1.png>
+Package pdftex.def Info: media/image1.png  used on input line 73.
+(pdftex.def)             Requested size: 247.6778pt x 166.01212pt.
+[1{C:/Users/LAKSHMAN/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users
+/LAKSHMAN/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}
+
+
+]
+<media/image2.png, id=18, 188.95593pt x 60.97781pt>
+File: media/image2.png Graphic file (type png)
+<use media/image2.png>
+Package pdftex.def Info: media/image2.png  used on input line 83.
+(pdftex.def)             Requested size: 247.6778pt x 79.92801pt.
+ [2 <./media/image1.png> <./media/image2.png>]
+<media/image3.png, id=24, 240.9pt x 69.25874pt>
+File: media/image3.png Graphic file (type png)
+<use media/image3.png>
+Package pdftex.def Info: media/image3.png  used on input line 134.
+(pdftex.def)             Requested size: 247.6778pt x 71.20941pt.
+<media/image4.png, id=25, 204.01219pt x 68.50594pt>
+File: media/image4.png Graphic file (type png)
+<use media/image4.png>
+Package pdftex.def Info: media/image4.png  used on input line 147.
+(pdftex.def)             Requested size: 247.6778pt x 83.17258pt.
+ [3]
+<media/image5.png, id=29, 181.42781pt x 62.48344pt>
+File: media/image5.png Graphic file (type png)
+<use media/image5.png>
+Package pdftex.def Info: media/image5.png  used on input line 160.
+(pdftex.def)             Requested size: 247.6778pt x 85.30145pt.
+
+Underfull \hbox (badness 3168) in paragraph at lines 179--181
+\OT1/ptm/m/n/10 tinct agri-cul-tural records. The tar-get vari-able is Yield
+ []
+
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ts1ptm.fd)
+<media/image6.png, id=30, 176.15813pt x 56.46094pt>
+File: media/image6.png Graphic file (type png)
+<use media/image6.png>
+Package pdftex.def Info: media/image6.png  used on input line 226.
+(pdftex.def)             Requested size: 247.6778pt x 79.38419pt.
+<media/image7.png, id=31, 237.88875pt x 67.75313pt>
+File: media/image7.png Graphic file (type png)
+<use media/image7.png>
+Package pdftex.def Info: media/image7.png  used on input line 236.
+(pdftex.def)             Requested size: 247.6778pt x 70.54427pt.
+
+[4 <./media/image3.png> <./media/image4.png> <./media/image5.png> <./media/imag
+e6.png>]
+<media/image8.png, id=46, 253.69781pt x 67.0003pt>
+File: media/image8.png Graphic file (type png)
+<use media/image8.png>
+Package pdftex.def Info: media/image8.png  used on input line 246.
+(pdftex.def)             Requested size: 247.6778pt x 65.41241pt.
+
+
+LaTeX Warning: Reference `fig9' on page 5 undefined on input line 252.
+
+<media/model_comparison.png, id=47, 247.6452pt x 143.5764pt>
+File: media/model_comparison.png Graphic file (type png)
+<use media/model_comparison.png>
+Package pdftex.def Info: media/model_comparison.png  used on input line 256.
+(pdftex.def)             Requested size: 232.19843pt x 134.62224pt.
+<media/svm_metrics.png, id=48, 251.9814pt x 202.356pt>
+File: media/svm_metrics.png Graphic file (type png)
+<use media/svm_metrics.png>
+Package pdftex.def Info: media/svm_metrics.png  used on input line 266.
+(pdftex.def)             Requested size: 247.6778pt x 198.90652pt.
+<media/rf_metrics.png, id=49, 251.9814pt x 202.356pt>
+File: media/rf_metrics.png Graphic file (type png)
+<use media/rf_metrics.png>
+Package pdftex.def Info: media/rf_metrics.png  used on input line 273.
+(pdftex.def)             Requested size: 247.6778pt x 198.90652pt.
+<media/xgboost_metrics.png, id=50, 251.9814pt x 202.356pt>
+File: media/xgboost_metrics.png Graphic file (type png)
+<use media/xgboost_metrics.png>
+Package pdftex.def Info: media/xgboost_metrics.png  used on input line 280.
+(pdftex.def)             Requested size: 247.6778pt x 198.90652pt.
+<media/ann_metrics.png, id=51, 242.3454pt x 165.7392pt>
+File: media/ann_metrics.png Graphic file (type png)
+<use media/ann_metrics.png>
+Package pdftex.def Info: media/ann_metrics.png  used on input line 287.
+(pdftex.def)             Requested size: 247.6778pt x 169.38554pt.
+<media/cnn_metrics.png, id=52, 251.9814pt x 202.356pt>
+File: media/cnn_metrics.png Graphic file (type png)
+<use media/cnn_metrics.png>
+Package pdftex.def Info: media/cnn_metrics.png  used on input line 294.
+(pdftex.def)             Requested size: 247.6778pt x 198.90652pt.
+<media/gb_metrics.png, id=53, 251.9814pt x 202.356pt>
+File: media/gb_metrics.png Graphic file (type png)
+<use media/gb_metrics.png>
+Package pdftex.def Info: media/gb_metrics.png  used on input line 301.
+(pdftex.def)             Requested size: 247.6778pt x 198.90652pt.
+<media/dt_metrics.png, id=54, 251.9814pt x 202.356pt>
+File: media/dt_metrics.png Graphic file (type png)
+<use media/dt_metrics.png>
+Package pdftex.def Info: media/dt_metrics.png  used on input line 308.
+(pdftex.def)             Requested size: 180.60315pt x 145.04161pt.
+[5 <./media/image7.png> <./media/image8.png> <./media/model_comparison.png> <./
+media/svm_metrics.png> <./media/rf_metrics.png>] [6 <./media/xgboost_metrics.pn
+g> <./media/ann_metrics.png> <./media/cnn_metrics.png> <./media/gb_metrics.png>
+] [7 <./media/dt_metrics.png>]
+Underfull \hbox (badness 3148) in paragraph at lines 427--428
+[]\OT1/ptm/b/n/10 Preprocessing Bridge\OT1/ptm/m/n/10 : In-vok-ing the trans-fo
+r-ma-tion
+ []
+
+[8]
+File: media/image1.png Graphic file (type png)
+<use media/image1.png>
+Package pdftex.def Info: media/image1.png  used on input line 436.
+(pdftex.def)             Requested size: 232.19843pt x 155.64012pt.
+<media/system_flowchart.png, id=79, 204.2832pt x 213.4374pt>
+File: media/system_flowchart.png Graphic file (type png)
+<use media/system_flowchart.png>
+Package pdftex.def Info: media/system_flowchart.png  used on input line 478.
+(pdftex.def)             Requested size: 247.6778pt x 258.77785pt.
+ [9]
+<media/ann_algorithm_flowchart.png, id=83, 251.9814pt x 163.3302pt>
+File: media/ann_algorithm_flowchart.png Graphic file (type png)
+<use media/ann_algorithm_flowchart.png>
+Package pdftex.def Info: media/ann_algorithm_flowchart.png  used on input line 
+487.
+(pdftex.def)             Requested size: 247.6778pt x 160.54597pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 505--506
+[]\OT1/ptm/b/n/10 Label En-cod-ing\OT1/ptm/m/n/10 : Cat-e-gor-i-cal fea-tures $
+\OML/cmm/m/it/10 c \OMS/cmsy/m/n/10 2
+ []
+
+LaTeX Font Info:    Trying to load font information for OT1+pcr on input line 5
+19.
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ot1pcr.fd
+File: ot1pcr.fd 2001/06/04 font definitions for OT1/pcr.
+)
+[10 <./media/system_flowchart.png> <./media/ann_algorithm_flowchart.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 537--539
+
+ []
+
+[11]
+Underfull \hbox (badness 4492) in paragraph at lines 586--587
+[]\OT1/ptm/b/n/10 Storage Sub-sys-tem\OT1/ptm/m/n/10 : 1TB NVMe SSD for high-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 607--608
+[] []\OT1/ptm/b/n/10 Input: \OT1/ptm/m/n/10 Raw Fea-ture Vec-tor $\OML/cmm/m/it
+/10 V \OT1/cmr/m/n/10 =
+ []
+
+LaTeX Font Info:    Trying to load font information for OMS+ptm on input line 6
+16.
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\omsptm.fd
+File: omsptm.fd 
+)
+LaTeX Font Info:    Font shape `OMS/ptm/m/n' in size <10> not available
+(Font)              Font shape `OMS/cmsy/m/n' tried instead on input line 616.
+
+Underfull \hbox (badness 10000) in paragraph at lines 619--619
+[] []\OT1/ptm/b/n/10 for \OT1/ptm/m/n/10 each nu-mer-i-cal at-tribute $\OML/cmm
+/m/it/10 n \OMS/cmsy/m/n/10 2
+ []
+
+
+Overfull \hbox (7.44118pt too wide) in paragraph at lines 623--624
+[] []$\OML/cmm/m/it/10 T \OMS/cmsy/m/n/10   []\OT1/cmr/m/n/10 ([]([\OML/cmm/m/i
+t/10 r[]; s[]; c[]; [][]; [] \OT1/cmr/m/n/10 ]))$ 
+ []
+
+[12] [13]
+Underfull \hbox (badness 1776) in paragraph at lines 722--724
+[]\OT1/ptm/m/it/10 D. Ar-ti-fi-cial Neu-ral Net-work (ANN): Back-prop-a-ga-tion
+
+ []
+
+[14]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 806--807
+[]\OT1/ptm/b/n/10 Standard Pre-dic-tors\OT1/ptm/m/n/10 : Ex-e-cuted via Scikit-
+learn's
+ []
+
+<media/image9.png, id=103, 1193.45876pt x 692.5875pt>
+File: media/image9.png Graphic file (type png)
+<use media/image9.png>
+Package pdftex.def Info: media/image9.png  used on input line 815.
+(pdftex.def)             Requested size: 232.19843pt x 134.74225pt.
+[15 <./media/image9.png>] [16] [17] [18] [19]
+Underfull \hbox (badness 10000) in paragraph at lines 1084--1085
+[]\OT1/ptm/b/n/10 Input Pars-ing\OT1/ptm/m/n/10 : The \OT1/pcr/m/n/10 /predict 
+\OT1/ptm/m/n/10 route uti-lizes
+ []
+
+[20] [21]
+** WARNING: Ignoring useless \section in Appendix (line 1179).
+** WARNING: Ignoring useless \section in Appendix (line 1189).
+
+Underfull \hbox (badness 7256) in paragraph at lines 1192--1193
+[]\OT1/ptm/b/n/10 Scenario A \OT1/ptm/m/n/10 (Re-gion: North, Soil: Loam, Rain-
+
+ []
+
+
+Underfull \hbox (badness 1552) in paragraph at lines 1193--1194
+\OT1/ptm/m/n/10 Temp: $\OT1/cmr/m/n/10 38[]$\OT1/ptm/m/n/10 C): Pre-dicted Yiel
+d = 1.25 Tons/Hectare
+ []
+
+** WARNING: Ignoring useless \section in Appendix (line 1197).
+** WARNING: Ignoring useless \section in Appendix (line 1217).
+
+Overfull \hbox (32.09729pt too wide) in paragraph at lines 1242--1242
+ []      \OT1/pcr/m/n/10 "confidence_interval": [float, float],[] 
+ []
+
+** WARNING: Ignoring useless \section in Appendix (line 1246).
+** WARNING: Ignoring useless \section in Appendix (line 1285).
+LaTeX Font Info:    Font shape `OT1/pcr/m/it' in size <10> not available
+(Font)              Font shape `OT1/pcr/m/sl' tried instead on input line 1288.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1288--1290
+[]\OT1/ptm/m/it/10 A. The Data Nor-mal-iza-tion En-gine
+ []
+
+
+Underfull \hbox (badness 1939) in paragraph at lines 1292--1294
+\OT1/ptm/m/n/10 Specifically, the Python mod-ule uti-lizes a "Thread-Safe
+ []
+
+[22]
+Underfull \hbox (badness 2142) in paragraph at lines 1295--1298
+[]\OT1/ptm/m/it/10 B. The Pre-dic-tion API Layer (\OT1/pcr/m/sl/10 PredictionAP
+I.py
+ []
+
+
+Underfull \hbox (badness 6493) in paragraph at lines 1299--1300
+[]\OT1/ptm/b/n/10 Categorical En-cod-ing\OT1/ptm/m/n/10 : Soil and Re-gion stri
+ngs
+ []
+
+** WARNING: Ignoring useless \section in Appendix (line 1310).
+** WARNING: Ignoring useless \section in Appendix (line 1323).
+[23]
+** WARNING: Ignoring useless \section in Appendix (line 1353).
+
+Underfull \hbox (badness 3240) in paragraph at lines 1354--1355
+[]\OT1/ptm/m/n/10 This sec-tion pro-vides a mas-sive 50-row reg-istry of
+ []
+
+** WARNING: Ignoring useless \section in Appendix (line 1420).
+** WARNING: Ignoring useless \section in Appendix (line 1435).
+** WARNING: Ignoring useless \section in Appendix (line 1502).
+** WARNING: Ignoring useless \section in Appendix (line 1534).
+
+Overfull \hbox (6.07831pt too wide) in paragraph at lines 1543--1554
+ [] 
+ []
+
+** WARNING: Ignoring useless \section in Appendix (line 1560).
+** WARNING: Ignoring useless \section in Appendix (line 1627).
+[24] [25] [26]
+Underfull \hbox (badness 10000) in paragraph at lines 1637--1639
+\OT1/ptm/m/n/10 This san-i-ti-za-tion mod-ule, im-ple-mented in the
+ []
+
+** WARNING: Ignoring useless \section in Appendix (line 1640).
+** WARNING: Ignoring useless \section in Appendix (line 1682).
+** WARNING: Ignoring useless \section in Appendix (line 1710).
+** WARNING: Ignoring useless \section in Appendix (line 1720).
+[27] [28] [29
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 1726--1727
+[]\OT1/ptm/m/n/8 K. Zhang and M. M[]uller, "Ma-chine learn-ing in pre-ci-sion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1726--1727
+\OT1/ptm/m/n/8 agri-cul-ture: Cur-rent sta-tus and fu-ture per-spec-tives," \OT
+1/ptm/m/it/8 IEEE
+ []
+
+
+Underfull \hbox (badness 5832) in paragraph at lines 1726--1727
+\OT1/ptm/m/it/8 Ac-cess\OT1/ptm/m/n/8 , vol. 11, pp. 32145--32167, 2023. [On-li
+ne]. Avail-able:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1731--1732
+[]\OT1/ptm/m/n/8 R. Gupta and S. Pa-tel, "CNN-based fea-ture ex-trac-tion for
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1731--1732
+\OT1/ptm/m/n/8 soil nu-tri-tional anal-y-sis," \OT1/ptm/m/it/8 Com-put-ers and 
+Elec-tron-ics in
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1731--1732
+\OT1/ptm/m/it/8 Agri-cul-ture\OT1/ptm/m/n/8 , vol. 195, p. 106789, 2022. [On-li
+ne]. Avail-able:
+ []
+
+
+Underfull \hbox (badness 4660) in paragraph at lines 1735--1736
+[]\OT1/ptm/m/n/8 B. Rossi and C. Tay-lor, "Trans-former ar-chi-tec-tures for lo
+ng-
+ []
+
+
+Underfull \hbox (badness 4156) in paragraph at lines 1735--1736
+\OT1/ptm/m/n/8 term agri-cul-tural time se-ries fore-cast-ing," \OT1/ptm/m/it/8
+ Ex-pert Sys-tems with
+ []
+
+
+Underfull \hbox (badness 6575) in paragraph at lines 1735--1736
+\OT1/ptm/m/it/8 Ap-pli-ca-tions\OT1/ptm/m/n/8 , vol. 240, p. 123456, 2025. [On-
+line]. Avail-able:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1740--1741
+[]\OT1/ptm/m/n/8 G. Her-nan-dez and H. Moore, "Ex-plain-able AI ar-chi-tec-ture
+s
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1740--1741
+\OT1/ptm/m/n/8 in smart agri-cul-tural de-ci-sion sup-port," \OT1/ptm/m/it/8 De
+-ci-sion Sup-port
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1740--1741
+\OT1/ptm/m/it/8 Sys-tems\OT1/ptm/m/n/8 , vol. 175, p. 114567, 2024. [On-line]. 
+Avail-able:
+ []
+
+
+Underfull \hbox (badness 2261) in paragraph at lines 1741--1742
+\OT1/ptm/m/it/8 nal\OT1/ptm/m/n/8 , vol. 10, no. 5, pp. 3212--3224, 2023. [On-l
+ine]. Avail-able:
+ []
+
+
+Underfull \hbox (badness 3646) in paragraph at lines 1743--1744
+\OT1/ptm/m/n/8 el-ing in mod-ern agri-cul-ture," \OT1/ptm/m/it/8 An-nual Re-vie
+w of Statis-tics and
+ []
+
+
+Underfull \hbox (badness 2452) in paragraph at lines 1744--1745
+[]\OT1/ptm/m/n/8 K. Wright and L. Green, "Flask mi-croser-vices for ML model
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1744--1745
+\OT1/ptm/m/n/8 de-ploy-ment in ru-ral agri-cul-tural zones," \OT1/ptm/m/it/8 Ag
+riEngi-neer-ing\OT1/ptm/m/n/8 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1744--1745
+\OT1/ptm/m/n/8 vol. 5, no. 1, pp. 12--25, 2023. [On-line]. Avail-able:
+ []
+
+[30
+
+]
+
+** Conference Paper **
+Before submitting the final camera ready copy, remember to:
+
+ 1. Manually equalize the lengths of two columns on the last page
+ of your paper;
+
+ 2. Ensure that any PostScript and/or PDF output post-processing
+ uses only Type 1 fonts and that every step in the generation
+ process uses the appropriate paper size.
+
+[31
+
+] (crop_yield_paper.aux)
+ ***********
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-01-04>
+ ***********
+
+
+LaTeX Warning: There were undefined references.
+
+ ) 
+Here is how much of TeX's memory you used:
+ 4796 strings out of 474486
+ 76920 string characters out of 5742338
+ 2041542 words of memory out of 5000000
+ 27017 multiletter control sequences out of 15000+600000
+ 606300 words of font info for 131 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 57i,13n,65p,2111b,386s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<C:/Users/LAKSHMAN/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/
+cm/cmex10.pfb><C:/Users/LAKSHMAN/AppData/Local/Programs/MiKTeX/fonts/type1/publ
+ic/amsfonts/cm/cmmi10.pfb><C:/Users/LAKSHMAN/AppData/Local/Programs/MiKTeX/font
+s/type1/public/amsfonts/cm/cmmi5.pfb><C:/Users/LAKSHMAN/AppData/Local/Programs/
+MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/LAKSHMAN/AppData/Loca
+l/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/LAKSHMAN/A
+ppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users
+/LAKSHMAN/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pf
+b><C:/Users/LAKSHMAN/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/
+cm/cmr6.pfb><C:/Users/LAKSHMAN/AppData/Local/Programs/MiKTeX/fonts/type1/public
+/amsfonts/cm/cmr7.pfb><C:/Users/LAKSHMAN/AppData/Local/Programs/MiKTeX/fonts/ty
+pe1/public/amsfonts/cm/cmr8.pfb><C:/Users/LAKSHMAN/AppData/Local/Programs/MiKTe
+X/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/LAKSHMAN/AppData/Local/Pr
+ograms/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Users/LAKSHMAN/AppDa
+ta/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Users/LAK
+SHMAN/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C
+:/Users/LAKSHMAN/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symb
+ols/msbm10.pfb><C:/Users/LAKSHMAN/AppData/Local/Programs/MiKTeX/fonts/type1/urw
+/courier/ucrr8a.pfb><C:/Users/LAKSHMAN/AppData/Local/Programs/MiKTeX/fonts/type
+1/urw/courier/ucrro8a.pfb><C:/Users/LAKSHMAN/AppData/Local/Programs/MiKTeX/font
+s/type1/urw/times/utmb8a.pfb><C:/Users/LAKSHMAN/AppData/Local/Programs/MiKTeX/f
+onts/type1/urw/times/utmbi8a.pfb><C:/Users/LAKSHMAN/AppData/Local/Programs/MiKT
+eX/fonts/type1/urw/times/utmr8a.pfb><C:/Users/LAKSHMAN/AppData/Local/Programs/M
+iKTeX/fonts/type1/urw/times/utmri8a.pfb>
+Output written on crop_yield_paper.pdf (31 pages, 1041709 bytes).
+PDF statistics:
+ 246 PDF objects out of 1000 (max. 8388607)
+ 0 named destinations out of 1000 (max. 500000)
+ 96 words of extra memory for PDF output out of 10000 (max. 10000000)
+

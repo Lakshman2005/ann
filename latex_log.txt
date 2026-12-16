@@ -1,0 +1,360 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (MiKTeX 24.1) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(crop_yield_paper.tex
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-01-04>
+
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/ieeetran\IEEEtran.cl
+s
+Document Class: IEEEtran 2015/08/26 V1.8b by Michael Shell
+-- See the "IEEEtran_HOWTO" manual for usage information.
+-- http://www.michaelshell.org/tex/ieeetran/
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ot1ptm.fd)
+-- Using 8.5in x 11in (letter) paper.
+-- Using PDF output.
+-- This is a 10 point document.
+) (C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/cite\cite.sty)
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+For additional information on amsmath, use the `?' option.
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty))
+ (C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty)
+ (C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty)
+)
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.st
+y))
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/algorithms\algorithm
+ic.sty
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty)
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty)
+)
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.st
+y
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.st
+y (C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty)
+
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphic
+s.cfg)
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.
+def)))
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/base\textcomp.sty)
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.c
+fg)
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.l
+tx))
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/tools\tabularx.sty
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty))
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.st
+y)
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-
+pdftex.def) (crop_yield_paper.aux)
+-- Lines per column: 56 (exact).
+
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf
+.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopd
+f-base.sty
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sy
+s.cfg))
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd)
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
+Overfull \hbox (5.30612pt too wide) in paragraph at lines 33--33
+ [] 
+
+Overfull \hbox (5.30612pt too wide) in paragraph at lines 33--33
+ [] 
+
+Overfull \hbox (5.30612pt too wide) in paragraph at lines 33--33
+ [] 
+[1{C:/Users/LAKSHMAN/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users
+/LAKSHMAN/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}] [2 <./med
+ia/image1.png> <./media/image2.png>] [3 <./media/image3.png>]
+Underfull \hbox (badness 3168) in paragraph at lines 177--179
+\OT1/ptm/m/n/10 tinct agri-cul-tural records. The tar-get vari-able is Yield
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ts1ptm.fd)
+[4 <./media/image4.png> <./media/image5.png> <./media/image6.png>] [5 <./media/
+image7.png> <./media/image8.png> <./media/image9.png>] [6]
+Underfull \hbox (badness 3148) in paragraph at lines 374--375
+[]\OT1/ptm/b/n/10 Preprocessing Bridge\OT1/ptm/m/n/10 : In-vok-ing the trans-fo
+r-ma-tion
+[7]
+Underfull \hbox (badness 10000) in paragraph at lines 408--409
+[]\OT1/ptm/b/n/10 Label En-cod-ing\OT1/ptm/m/n/10 : Cat-e-gor-i-cal fea-tures $
+\OML/cmm/m/it/10 c \OMS/cmsy/m/n/10 2
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ot1pcr.fd)
+Underfull \hbox (badness 10000) in paragraph at lines 440--442
+
+[8]
+Underfull \hbox (badness 4492) in paragraph at lines 489--490
+[]\OT1/ptm/b/n/10 Storage Sub-sys-tem\OT1/ptm/m/n/10 : 1TB NVMe SSD for high-
+[9]
+Underfull \hbox (badness 10000) in paragraph at lines 510--511
+[] []\OT1/ptm/b/n/10 Input: \OT1/ptm/m/n/10 Raw Fea-ture Vec-tor $\OML/cmm/m/it
+/10 V \OT1/cmr/m/n/10 =
+(C:\Users\LAKSHMAN\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\omsptm.fd)
+Underfull \hbox (badness 10000) in paragraph at lines 522--522
+[] []\OT1/ptm/b/n/10 for \OT1/ptm/m/n/10 each nu-mer-i-cal at-tribute $\OML/cmm
+/m/it/10 n \OMS/cmsy/m/n/10 2
+
+Overfull \hbox (7.44118pt too wide) in paragraph at lines 526--527
+[] []$\OML/cmm/m/it/10 T \OMS/cmsy/m/n/10   []\OT1/cmr/m/n/10 ([]([\OML/cmm/m/i
+t/10 r[]; s[]; c[]; [][]; [] \OT1/cmr/m/n/10 ]))$ 
+[10]
+Underfull \hbox (badness 1776) in paragraph at lines 625--627
+[]\OT1/ptm/m/it/10 D. Ar-ti-fi-cial Neu-ral Net-work (ANN): Back-prop-a-ga-tion
+
+[11] [12]
+Underfull \hbox (badness 10000) in paragraph at lines 709--710
+[]\OT1/ptm/b/n/10 Standard Pre-dic-tors\OT1/ptm/m/n/10 : Ex-e-cuted via Scikit-
+learn's
+[13] [14] [15] [16] [17]
+! Missing $ inserted.
+<inserted text> 
+                $
+l.987 ... utilizes \texttt{request.form.to_dict()}
+                                                   to capture user entries.
+! Extra }, or forgotten $.
+<recently read> \egroup 
+                        
+l.987 ... utilizes \texttt{request.form.to_dict()}
+                                                   to capture user entries.
+
+! LaTeX Error: Command \item invalid in math mode.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.988     \item
+                \textbf{Feature Alignment}: A critical challenge was ensurin...
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.988     \item \textbf
+                       {Feature Alignment}: A critical challenge was ensurin...
+
+
+! LaTeX Error: Something's wrong--perhaps a missing \item.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.988     \item \textbf
+                       {Feature Alignment}: A critical challenge was ensurin...
+
+
+! LaTeX Error: Command \item invalid in math mode.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.989     \item
+                \textbf{Asynchronous Inference}: To maintain a sub-200ms res...
+
+! Missing $ inserted.
+<inserted text> 
+                $
+l.989     \item \textbf
+                       {Asynchronous Inference}: To maintain a sub-200ms res...
+
+! Missing } inserted.
+<inserted text> 
+                }
+l.989     \item \textbf
+                       {Asynchronous Inference}: To maintain a sub-200ms res...
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 987--989
+[]\OT1/ptm/b/n/10 Input Pars-ing\OT1/ptm/m/n/10 : The \OT1/pcr/m/n/10 /predict 
+\OT1/ptm/m/n/10 route uti-lizes
+
+Overfull \hbox (85.84512pt too wide) in paragraph at lines 987--989
+\OT1/pcr/m/n/10 request.form.to$[]\OML/cmm/m/it/10 ict\OT1/cmr/m/n/10 ()\OML/cm
+m/m/it/10 tocaptureuserentries:[] \OT1/cmr/m/n/10 :
+
+Overfull \hbox (609.16762pt too wide) in paragraph at lines 987--989
+\OML/cmm/m/it/10 Acriticalchallengewasensuringthatthe\OT1/cmr/m/n/10 "\OML/cmm/
+m/it/10 UserInput\OT1/cmr/m/n/10 "\OML/cmm/m/it/10 sequenceexactlymatchedthe\OT
+1/cmr/m/n/10 "\OML/cmm/m/it/10 TrainingFeature\OT1/cmr/m/n/10 "\OML/cmm/m/it/10
+ sequence:Weimplementeda\OT1/cmr/m/n/10 "\OML/cmm/m/it/10 FeatureMapper\OT1/cmr
+/m/n/10 "\OML/cmm/m/it/10 classthatreconstructstheinputvectorinreal \OMS/cmsy/m
+/n/10 ^^@
+[18]
+** WARNING: Ignoring useless \section in Appendix (line 1082).
+** WARNING: Ignoring useless \section in Appendix (line 1092).
+
+Underfull \hbox (badness 7256) in paragraph at lines 1095--1096
+[]\OT1/ptm/b/n/10 Scenario A \OT1/ptm/m/n/10 (Re-gion: North, Soil: Loam, Rain-
+
+
+Underfull \hbox (badness 1552) in paragraph at lines 1096--1097
+\OT1/ptm/m/n/10 Temp: $\OT1/cmr/m/n/10 38[]$\OT1/ptm/m/n/10 C): Pre-dicted Yiel
+d = 1.25 Tons/Hectare
+** WARNING: Ignoring useless \section in Appendix (line 1100).
+** WARNING: Ignoring useless \section in Appendix (line 1120).
+[19]
+Overfull \hbox (32.09729pt too wide) in paragraph at lines 1145--1145
+ []      \OT1/pcr/m/n/10 "confidence_interval": [float, float],[] 
+** WARNING: Ignoring useless \section in Appendix (line 1149).
+** WARNING: Ignoring useless \section in Appendix (line 1188).
+
+Underfull \hbox (badness 10000) in paragraph at lines 1191--1193
+[]\OT1/ptm/m/it/10 A. The Data Nor-mal-iza-tion En-gine
+
+Underfull \hbox (badness 1939) in paragraph at lines 1195--1197
+\OT1/ptm/m/n/10 Specifically, the Python mod-ule uti-lizes a "Thread-Safe
+
+Underfull \hbox (badness 2142) in paragraph at lines 1198--1201
+[]\OT1/ptm/m/it/10 B. The Pre-dic-tion API Layer (\OT1/pcr/m/sl/10 PredictionAP
+I.py
+
+Underfull \hbox (badness 6493) in paragraph at lines 1202--1203
+[]\OT1/ptm/b/n/10 Categorical En-cod-ing\OT1/ptm/m/n/10 : Soil and Re-gion stri
+ngs
+** WARNING: Ignoring useless \section in Appendix (line 1213).
+** WARNING: Ignoring useless \section in Appendix (line 1226).
+[20]
+** WARNING: Ignoring useless \section in Appendix (line 1256).
+
+Underfull \hbox (badness 3240) in paragraph at lines 1257--1258
+[]\OT1/ptm/m/n/10 This sec-tion pro-vides a mas-sive 50-row reg-istry of
+** WARNING: Ignoring useless \section in Appendix (line 1323).
+** WARNING: Ignoring useless \section in Appendix (line 1338).
+** WARNING: Ignoring useless \section in Appendix (line 1405).
+** WARNING: Ignoring useless \section in Appendix (line 1437).
+[21]
+Overfull \hbox (6.07831pt too wide) in paragraph at lines 1446--1457
+ [] 
+** WARNING: Ignoring useless \section in Appendix (line 1463).
+** WARNING: Ignoring useless \section in Appendix (line 1530).
+
+Underfull \hbox (badness 10000) in paragraph at lines 1540--1542
+\OT1/ptm/m/n/10 This san-i-ti-za-tion mod-ule, im-ple-mented in the
+** WARNING: Ignoring useless \section in Appendix (line 1543).
+** WARNING: Ignoring useless \section in Appendix (line 1585).
+** WARNING: Ignoring useless \section in Appendix (line 1613).
+** WARNING: Ignoring useless \section in Appendix (line 1623).
+[22] [23] [24]
+Underfull \hbox (badness 10000) in paragraph at lines 1628--1629
+[]\OT1/ptm/m/n/8 K. Zhang and M. M[]uller, "Ma-chine learn-ing in pre-ci-sion
+
+Underfull \hbox (badness 10000) in paragraph at lines 1628--1629
+\OT1/ptm/m/n/8 agri-cul-ture: Cur-rent sta-tus and fu-ture per-spec-tives," \OT
+1/ptm/m/it/8 IEEE
+
+Underfull \hbox (badness 5832) in paragraph at lines 1628--1629
+\OT1/ptm/m/it/8 Ac-cess\OT1/ptm/m/n/8 , vol. 11, pp. 32145--32167, 2023. [On-li
+ne]. Avail-able:
+
+Underfull \hbox (badness 10000) in paragraph at lines 1633--1634
+[]\OT1/ptm/m/n/8 R. Gupta and S. Pa-tel, "CNN-based fea-ture ex-trac-tion for
+
+Underfull \hbox (badness 10000) in paragraph at lines 1633--1634
+\OT1/ptm/m/n/8 soil nu-tri-tional anal-y-sis," \OT1/ptm/m/it/8 Com-put-ers and 
+Elec-tron-ics in
+
+Underfull \hbox (badness 10000) in paragraph at lines 1633--1634
+\OT1/ptm/m/it/8 Agri-cul-ture\OT1/ptm/m/n/8 , vol. 195, p. 106789, 2022. [On-li
+ne]. Avail-able:
+
+Underfull \hbox (badness 4660) in paragraph at lines 1637--1638
+[]\OT1/ptm/m/n/8 B. Rossi and C. Tay-lor, "Trans-former ar-chi-tec-tures for lo
+ng-
+
+Underfull \hbox (badness 4156) in paragraph at lines 1637--1638
+\OT1/ptm/m/n/8 term agri-cul-tural time se-ries fore-cast-ing," \OT1/ptm/m/it/8
+ Ex-pert Sys-tems with
+
+Underfull \hbox (badness 6575) in paragraph at lines 1637--1638
+\OT1/ptm/m/it/8 Ap-pli-ca-tions\OT1/ptm/m/n/8 , vol. 240, p. 123456, 2025. [On-
+line]. Avail-able:
+
+Underfull \hbox (badness 10000) in paragraph at lines 1642--1643
+[]\OT1/ptm/m/n/8 G. Her-nan-dez and H. Moore, "Ex-plain-able AI ar-chi-tec-ture
+s
+
+Underfull \hbox (badness 10000) in paragraph at lines 1642--1643
+\OT1/ptm/m/n/8 in smart agri-cul-tural de-ci-sion sup-port," \OT1/ptm/m/it/8 De
+-ci-sion Sup-port
+
+Underfull \hbox (badness 10000) in paragraph at lines 1642--1643
+\OT1/ptm/m/it/8 Sys-tems\OT1/ptm/m/n/8 , vol. 175, p. 114567, 2024. [On-line]. 
+Avail-able:
+
+Underfull \hbox (badness 2261) in paragraph at lines 1643--1644
+\OT1/ptm/m/it/8 nal\OT1/ptm/m/n/8 , vol. 10, no. 5, pp. 3212--3224, 2023. [On-l
+ine]. Avail-able:
+
+Underfull \hbox (badness 3646) in paragraph at lines 1645--1646
+\OT1/ptm/m/n/8 el-ing in mod-ern agri-cul-ture," \OT1/ptm/m/it/8 An-nual Re-vie
+w of Statis-tics and
+
+Underfull \hbox (badness 2452) in paragraph at lines 1646--1647
+[]\OT1/ptm/m/n/8 K. Wright and L. Green, "Flask mi-croser-vices for ML model
+
+Underfull \hbox (badness 10000) in paragraph at lines 1646--1647
+\OT1/ptm/m/n/8 de-ploy-ment in ru-ral agri-cul-tural zones," \OT1/ptm/m/it/8 Ag
+riEngi-neer-ing\OT1/ptm/m/n/8 ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 1646--1647
+\OT1/ptm/m/n/8 vol. 5, no. 1, pp. 12--25, 2023. [On-line]. Avail-able:
+[25] [26]
+! Misplaced alignment tab character &.
+<argument> AI &
+                Society
+l.1657 ... Ensemble Models," \textit{AI & Society}
+                                                  , 2023.
+[27]
+
+** Conference Paper **
+Before submitting the final camera ready copy, remember to:
+
+ 1. Manually equalize the lengths of two columns on the last page
+ of your paper;
+
+ 2. Ensure that any PostScript and/or PDF output post-processing
+ uses only Type 1 fonts and that every step in the generation
+ process uses the appropriate paper size.
+
+[28] (crop_yield_paper.aux) )
+(see the transcript file for additional information)<C:/Users/LAKSHMAN/AppData/
+Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/LAKSH
+MAN/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:
+/Users/LAKSHMAN/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cm
+mi5.pfb><C:/Users/LAKSHMAN/AppData/Local/Programs/MiKTeX/fonts/type1/public/ams
+fonts/cm/cmmi6.pfb><C:/Users/LAKSHMAN/AppData/Local/Programs/MiKTeX/fonts/type1
+/public/amsfonts/cm/cmmi7.pfb><C:/Users/LAKSHMAN/AppData/Local/Programs/MiKTeX/
+fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/LAKSHMAN/AppData/Local/Progr
+ams/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/LAKSHMAN/AppData/
+Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/LAKSHMA
+N/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Use
+rs/LAKSHMAN/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.p
+fb><C:/Users/LAKSHMAN/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts
+/cm/cmsy10.pfb><C:/Users/LAKSHMAN/AppData/Local/Programs/MiKTeX/fonts/type1/pub
+lic/amsfonts/cm/cmsy6.pfb><C:/Users/LAKSHMAN/AppData/Local/Programs/MiKTeX/font
+s/type1/public/amsfonts/cm/cmsy7.pfb><C:/Users/LAKSHMAN/AppData/Local/Programs/
+MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/LAKSHMAN/AppData/Loca
+l/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb><C:/Users/LAKS
+HMAN/AppData/Local/Programs/MiKTeX/fonts/type1/urw/courier/ucrb8a.pfb><C:/Users
+/LAKSHMAN/AppData/Local/Programs/MiKTeX/fonts/type1/urw/courier/ucrr8a.pfb><C:/
+Users/LAKSHMAN/AppData/Local/Programs/MiKTeX/fonts/type1/urw/courier/ucrro8a.pf
+b><C:/Users/LAKSHMAN/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmb8a
+.pfb><C:/Users/LAKSHMAN/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utm
+bi8a.pfb><C:/Users/LAKSHMAN/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times
+/utmr8a.pfb><C:/Users/LAKSHMAN/AppData/Local/Programs/MiKTeX/fonts/type1/urw/ti
+mes/utmri8a.pfb>
+Output written on crop_yield_paper.pdf (28 pages, 537873 bytes).
+Transcript written on crop_yield_paper.log.
